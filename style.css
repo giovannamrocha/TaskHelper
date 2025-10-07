@@ -1,0 +1,112 @@
+/* Estilos gerais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+}
+ 
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #e75050;
+  color: white;
+  padding: 1rem;
+}
+ 
+.logo {
+  font-size: 1.5rem;
+  font-family: 'Times New Roman', Times, serif;
+}
+ 
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: white;
+}
+ 
+.container {
+  display: flex;
+}
+ 
+.sidebar {
+  width: 200px;
+  background-color: #f0f0f0;
+  padding: 1rem;
+}
+ 
+.sidebar ul {
+  list-style: none;
+}
+ 
+.sidebar a {
+  display: block;
+  margin-bottom: 1rem;
+  text-decoration: none;
+  color: #333;
+}
+ 
+.content {
+  flex: 1;
+  padding: 1rem;
+}
+ 
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+ 
+.task-card {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 1rem;
+  background-color: #fff;
+}
+ 
+/* Media Query  para Tablet */
+@media (max-width: 1024px) {
+  .task-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+ 
+/* Media Query para Mobile */
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+ 
+  .sidebar {
+    display: none;
+    width: 100%;
+  }
+ 
+  .menu-toggle {
+    display: block;
+  }
+ 
+  .task-grid {
+    grid-template-columns: 1fr;
+  }
+ 
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+ 
+  .task-card {
+    font-size: 1rem;
+  }
+ 
+  .user {
+    font-size: 0.9rem;
+  }
+}
